@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Courier: Ring Run</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1c2c; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  canvas { width: min(100vw, 133.33vh); height: min(75vw, 100vh); display: block;
+           box-shadow: 0 0 60px rgba(0,0,0,.55); background: #87b7d9; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="960" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
